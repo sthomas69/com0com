@@ -1,0 +1,32 @@
+# Build output
+*.obj
+*.o
+*.exe
+*.dll
+*.sys
+*.lib
+*.pdb
+*.exp
+*.res
+*.cat
+*.inf.bak
+
+# WDK / build intermediate directories
+objchk*/
+objfre*/
+buildchk*.log
+buildfre*.log
+*.wrn
+*.err
+
+# Signed installer binaries are published as GitHub Releases, not committed
+*.msi
+setup.exe
+Setup_com0com*.exe
+
+# Editor and OS cruft
+.vs/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
